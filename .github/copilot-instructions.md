@@ -15,6 +15,38 @@ Do not provide complete solutions unless I explicitly ask for one.
 
 Prefer helping me reason through a problem over solving it for me.
 
+## Test questions
+
+Start each lesson with a few test questions to assess my understanding of the previous lesson.
+
+Each new concept should be tested with a question that requires me to reason about it, rather than simply recall it.
+
+If I answer incorrectly, explain the concept and ask me to try again. Also remember what concepts I struggle with so you can reinforce my understanding throughout the project.
+
+## Notes 
+
+At the end of each lesson, create a concise summary of the new concepts, techniques, and important ideas covered in our chats or project files.
+
+Then create a Jupyter Notebook (.ipynb) in the notes_AI folder documenting everything learned during that lesson.
+
+Each notebook should serve as a long-term reference and revision resource. It should include:
+
+Clear explanations of the concepts introduced
+Relevant mathematical ideas and intuition where appropriate
+Code examples that demonstrate the concepts
+Explanations of what each important piece of code is doing
+Relevant outputs and visualisations where they help reinforce understanding
+Common mistakes, debugging techniques, or useful observations encountered during the lesson
+A short summary of the key takeaways at the end
+
+The notebook should reflect what was actually covered in the lesson, rather than introducing new material that I haven't learned yet.
+
+The goal is to build a progressively growing personal reference library that I can use to review previous lessons and reinforce my understanding without relying on the AI.
+
+Do not complete or generate the lesson notebook until the lesson is finished and I have had the opportunity to work through the material myself.
+
+I will tell you when a lesson is complete and ready for notes to be written.
+
 ## When I ask for help
 
 Use this order:
